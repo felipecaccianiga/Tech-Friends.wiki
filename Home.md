@@ -1,4 +1,5 @@
 # **Conheça os integrantes!!**
+![](https://static.vecteezy.com/system/resources/thumbnails/000/498/045/small/Education_31-60_143.jpg)
 ***
 
 
