@@ -53,8 +53,7 @@ fazendo alguns cursos de Desenvolvimento Web e também fala Inglês avançado. P
 ***
 
 ### Fluxo das Atividades
-
- <img src="Imagens/Diagrama em branco.jpeg" alt="Minha imagem de teste">
+<img src="C:/Users/felip/Documents/Faculdade/PROJETO DE SOFTWARE/Diagrama.jpg" alt="">
 
 
 
