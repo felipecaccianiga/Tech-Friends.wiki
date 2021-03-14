@@ -54,6 +54,7 @@ fazendo alguns cursos de Desenvolvimento Web e também fala Inglês avançado. P
 
 ### Fluxo das Atividades
 
+ <img src="Imagens/Diagrama em branco.jpeg" alt="Minha imagem de teste">
 
 
 
