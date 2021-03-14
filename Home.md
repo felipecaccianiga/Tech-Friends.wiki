@@ -54,4 +54,6 @@ fazendo alguns cursos de Desenvolvimento Web e também fala Inglês avançado. P
 
 ### Fluxo das Atividades
 
+![Diagrama em branco](https://user-images.githubusercontent.com/56848726/111082899-85aebd80-84e9-11eb-9b4f-12a8548ea0f5.jpeg)
+
 
