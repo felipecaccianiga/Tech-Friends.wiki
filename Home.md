@@ -54,5 +54,5 @@ fazendo alguns cursos de Desenvolvimento Web e também fala Inglês avançado. P
 
 ### Fluxo das Atividades
 
-![](https://prnt.sc/10lmkk9)
+![](file:///C:/Users/felip/Documents/Faculdade/PROJETO%20DE%20SOFTWARE/diagrama.html)
 
