@@ -53,7 +53,6 @@ fazendo alguns cursos de Desenvolvimento Web e também fala Inglês avançado. P
 ***
 
 ### Fluxo das Atividades
-<img src="C:/Users/felip/Documents/Faculdade/PROJETO DE SOFTWARE/Diagrama.jpg" alt="">
 
-
+![](https://image.flaticon.com/icons/png/512/2111/2111122.png)
 
