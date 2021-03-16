@@ -32,8 +32,8 @@ fazendo alguns cursos de Desenvolvimento Web e também fala Inglês avançado. P
 
 <table border = "1">
     <tr>
-        <td> <b> Atores </b></td>
-        <td> <b> Atividades </b></td>
+        <th>  Atores </th>
+        <th> Atividades </th>
     </tr>
     <tr>
         <td> Clientes </td>
