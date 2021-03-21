@@ -28,7 +28,7 @@ fazendo alguns cursos de Desenvolvimento Web e também fala Inglês avançado. P
 
 ## Entendendo o cenário de negócio da sua aplicação
 
-### Lista de Atividades
+## Lista de Atividades
 
 <table border = "1">
     <tr>
@@ -52,8 +52,8 @@ fazendo alguns cursos de Desenvolvimento Web e também fala Inglês avançado. P
 
 ***
 
-### Fluxo das Atividades
+## Fluxo das Atividades
 
-![Diagrama em branco](https://user-images.githubusercontent.com/56848726/111082961-e0e0b000-84e9-11eb-97e9-1d1894e27fdd.jpeg)
+![diagrama2](https://user-images.githubusercontent.com/56848726/111918777-85706e00-8a65-11eb-809d-c2333da96a9b.jpg)
 
 
