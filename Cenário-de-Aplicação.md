@@ -28,5 +28,6 @@
 
 
 ## Fluxo das Atividades
+![diagrama3](https://user-images.githubusercontent.com/56848726/111919696-12b5c180-8a6a-11eb-9029-e3bebead68c2.jpg)
 
 
