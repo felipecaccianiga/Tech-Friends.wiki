@@ -2,7 +2,7 @@
 
 
 ## Atores
-
+<html>
     <table border="1">
         <tr>
             <th> Atores </th>
@@ -21,3 +21,5 @@
             <td> Recolhe o produto do vendedor e entrega ao cliente.</td>
         </tr>
     </table>
+</html>
+
