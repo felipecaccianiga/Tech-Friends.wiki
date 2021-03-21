@@ -11,7 +11,7 @@ Loja destinada à venda de peças de computador para uso doméstico e de microem
 
 
 
-# **Conheça os integrantes!!**
+# 👨‍🎓 **Conheça os integrantes!!**
 
 
 
