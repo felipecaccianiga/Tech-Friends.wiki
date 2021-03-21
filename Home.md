@@ -24,36 +24,3 @@ fazendo alguns cursos de Desenvolvimento Web e também fala Inglês avançado. P
 ## **Maurício Mourão Jorge** <br>
 > Cursando Ciências da Computação na Universidade Presbiteriana Mackenzie. Entusiasta da tecnologia, pretende especialização na área de Segurança Digital. Conhecimentos em C, C++, Python e Inglês avançado.
 
-***
-
-## Entendendo o cenário de negócio da sua aplicação
-
-## Lista de Atividades
-
-<table border = "1">
-    <tr>
-        <th>  Atores </th>
-        <th> Atividades </th>
-    </tr>
-    <tr>
-        <td> Clientes </td>
-        <td> Procuram comprar os produtos oferecidos </td>
-    </tr>
-    <tr>
-        <td> Vendedores </td>
-        <td> Cadastram os produtos e os vendem para os clientes </td>
-    </tr>
-    <tr>
-        <td> Empresa de entrega </td>
-        <td> Responsável por entregar os produtos </td>
-    </tr>
-</table>
-
-
-***
-
-## Fluxo das Atividades
-
-![diagrama2](https://user-images.githubusercontent.com/56848726/111918777-85706e00-8a65-11eb-809d-c2333da96a9b.jpg)
-
-
