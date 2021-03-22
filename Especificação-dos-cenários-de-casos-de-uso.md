@@ -12,3 +12,4 @@ Não dividimos por partes, fizemos tudo juntos.
 ### Caso 1 - Compra do produto (cliente)
 
 ![AnyConv com__pedidocliente](https://user-images.githubusercontent.com/56848726/111932004-3b09e400-8a9b-11eb-9a9c-f6c6cefb927f.jpg)
+![AnyConv com__fluxoprincipalcliente](https://user-images.githubusercontent.com/56848726/111932794-f717de80-8a9c-11eb-815c-ace9a9c586eb.jpg)
