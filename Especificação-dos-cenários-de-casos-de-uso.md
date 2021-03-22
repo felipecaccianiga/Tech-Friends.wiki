@@ -28,5 +28,6 @@ Não dividimos por partes, fizemos tudo juntos.
 
 ![AnyConv com__entrega](https://user-images.githubusercontent.com/56848726/111935775-fb46fa80-8aa2-11eb-97d8-f7d005227128.jpg)
 ![AnyConv com__fluxo principal entrega](https://user-images.githubusercontent.com/56848726/111936142-d56e2580-8aa3-11eb-82cc-676a628f8f59.jpg)
+![AnyConv com__fluxo alternativo entrega](https://user-images.githubusercontent.com/56848726/111936614-dbb0d180-8aa4-11eb-9248-392e899e5494.jpg)
 
 
