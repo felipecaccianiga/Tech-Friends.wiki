@@ -10,7 +10,7 @@
         </tr>
         <tr>
             <td> Cliente </td>
-            <td> Vai procurar os produtos, realizar cadastro, comprar produtos e pagar.</td>
+            <td> Vai procurar os produtos, realizar cadastro ou login, comprar produtos e pagar.</td>
         </tr>
         <tr>
             <td> Vendedor </td>
