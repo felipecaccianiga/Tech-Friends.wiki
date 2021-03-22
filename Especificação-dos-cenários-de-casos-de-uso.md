@@ -10,3 +10,4 @@ Não dividimos por partes, fizemos tudo juntos.
 ## Especificações dos casos de uso
 
 ### Caso 1 - Compra do produto (cliente)
+
