@@ -17,3 +17,5 @@ Não dividimos por partes, fizemos tudo juntos.
 
 
 ### Caso 2 - Vendedor envia o produto para a empresa de entrega
+
+![AnyConv com__vendedor](https://user-images.githubusercontent.com/56848726/111933915-32b3a800-8a9f-11eb-9cd2-a475fc8bc12a.jpg)
