@@ -16,4 +16,4 @@ Não dividimos por partes, fizemos tudo juntos.
 ![AnyConv com__fluxo alternativo](https://user-images.githubusercontent.com/56848726/111933338-00ee1180-8a9e-11eb-9cb1-bd5c2f72f5de.jpg)
 
 
-### Caso 2 - Envio da loja para a empresa de entrega
+### Caso 2 - Vendedor envia o produto para a empresa de entrega
