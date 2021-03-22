@@ -21,4 +21,8 @@ Não dividimos por partes, fizemos tudo juntos.
 ![AnyConv com__vendedor](https://user-images.githubusercontent.com/56848726/111933915-32b3a800-8a9f-11eb-9cd2-a475fc8bc12a.jpg)
 ![AnyConv com__fluxo principal vendedor](https://user-images.githubusercontent.com/56848726/111934392-106e5a00-8aa0-11eb-8831-d7aef8b23c0d.jpg)
 ![AnyConv com__fluxo alternativo vendedor1](https://user-images.githubusercontent.com/56848726/111934849-04cf6300-8aa1-11eb-833c-f4d84e1f43df.jpg)
+![AnyConv com__fluxo alternativo vendedor 2](https://user-images.githubusercontent.com/56848726/111935254-d9994380-8aa1-11eb-886f-879ab18022a4.jpg)
+
+
+### Caso 3 - Empresa de entrega envia o produto para o cliente
 
