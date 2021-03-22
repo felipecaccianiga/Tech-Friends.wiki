@@ -14,3 +14,6 @@ Não dividimos por partes, fizemos tudo juntos.
 ![AnyConv com__pedidocliente](https://user-images.githubusercontent.com/56848726/111932004-3b09e400-8a9b-11eb-9a9c-f6c6cefb927f.jpg)
 ![AnyConv com__fluxoprincipalcliente](https://user-images.githubusercontent.com/56848726/111932794-f717de80-8a9c-11eb-815c-ace9a9c586eb.jpg)
 ![AnyConv com__fluxo alternativo](https://user-images.githubusercontent.com/56848726/111933338-00ee1180-8a9e-11eb-9cb1-bd5c2f72f5de.jpg)
+
+
+### Caso 2 - Envio da loja para a empresa de entrega
