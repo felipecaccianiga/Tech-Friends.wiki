@@ -1,7 +1,7 @@
 # Diagrama de casos de uso
 
 
-## 🗂 Atores
+## 🗂 Atores/Dicionário
 <html>
     <table border="1">
         <tr>
