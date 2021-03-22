@@ -10,15 +10,15 @@
         </tr>
         <tr>
             <td> Cliente </td>
-            <td> Vai procurar os produtos, realizar cadastro ou login, comprar produtos e pagar.</td>
+            <td> Vai procurar o produto, escolher produto, realizar cadastro ou login, realizar a compra e solicitar reembolso.</td>
         </tr>
         <tr>
             <td> Vendedor </td>
-            <td> Vender produtos, pedir a autenticação do banco para o pagamento e dar suporte ao cliente. </td>
+            <td> Vender produtos, separar pedido, despachar pedido e dar suporte (reembolso) ao cliente. </td>
         </tr>
         <tr>
             <td> Empresa de entrega </td>
-            <td> Recolhe o produto do vendedor e entrega ao cliente.</td>
+            <td> Recolhe o produto do vendedor, entrega ao cliente e contata o vendedor.</td>
         </tr>
     </table>
 </html>
