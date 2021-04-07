@@ -1,6 +1,7 @@
 # Diagrama de Classe de Domínio
 
-![diagrama de classes](https://user-images.githubusercontent.com/56848726/113796749-5b39d400-9726-11eb-8890-42dd21090202.png)
+![diagram de classes certo](https://user-images.githubusercontent.com/56848726/113867894-74be3880-9785-11eb-8a19-0629de85fef5.png)
+
 
 
 ## 📚 Dicionário
