@@ -6,10 +6,11 @@
 
 ## 📚 Dicionário
 
+
 ### Cliente
 
 <html>
-    <table border="1">
+    <table border="1" widht="1000">
         <tr>
             <td> Nome </td>
             <td> Nome do cliente para identificação.</td>
@@ -31,6 +32,24 @@
             <td> E-mail do cliente para cadastro. </td>
         </tr>
     </table>
+</html>
+
+***
+
+
+### Pagamento
+
+<html>
+    <table border="1">
+        <tr>
+            <td> Método </td>
+            <td> Métodos de pagamento disponíveis na hora de fechar o pedido.</td>
+        </tr>
+        <tr>
+            <td> Informações do cartão </td>
+            <td> Informações do cartão do cliente para que a compra seja efetuada. </td>
+        </tr>
+    </table>    
 </html>
 
 
