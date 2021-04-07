@@ -1,4 +1,4 @@
-# Especificação dos cenários de casos de uso
+# Especificação dos Cenários de Casos de Uso
 
 Não dividimos por partes, fizemos tudo juntos.
 
