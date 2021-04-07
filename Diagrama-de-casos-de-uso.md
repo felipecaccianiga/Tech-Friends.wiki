@@ -1,4 +1,4 @@
-# Diagrama de casos de uso
+# Diagrama de Casos de Uso
 
 
 ## 🗂 Atores/Dicionário
