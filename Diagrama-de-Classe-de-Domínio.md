@@ -10,7 +10,7 @@
 ### Cliente
 
 <html>
-    <table border="1" widht="1000">
+    <table border="1">
         <tr>
             <td> Nome </td>
             <td> Nome do cliente para identificação.</td>
@@ -51,5 +51,92 @@
         </tr>
     </table>    
 </html>
+
+***
+
+### Vendedor 
+<html>
+    <table border="1">
+        <tr>
+            <td> CNPJ</td>
+            <td> CNPJ da loja. </td>
+        </tr>
+        <tr>
+            <td> Endereço </td>
+            <td> Endereço da loja. </td>
+        </tr>
+        <tr>
+            <td> Telefone </td>
+            <td> Telefone da loja. </td>
+        </tr>
+        <tr>
+            <td> E-mail </td>
+            <td> E-mail da loja. </td>
+        </tr>
+    </table>    
+</html>
+
+***
+
+### Produto
+
+<html>
+    <table border="1">
+        <tr>
+            <td> Código </td>
+            <td> Código de identificação do produto. </td>
+        </tr>
+        <tr>
+            <td> Preço </td>
+            <td> Preço do produto. </td>
+        </tr>
+    </table>    
+</html>
+
+***
+
+### Pedido
+
+<html>
+    <table border="1">
+        <tr>
+            <td> Código </td>
+            <td> Código do pedido (para identificação). </td>
+        </tr>
+        <tr>
+            <td> Código de rastreio </td>
+            <td> Código de rastreio do produto. </td>
+        </tr>
+    </table>    
+</html>
+
+***
+
+### Empresa de Entrega
+
+<html>
+    <table border="1">
+        <tr>
+            <td> Nome </td>
+            <td> Nome da empresa de entrega. </td>
+        </tr>
+        <tr>
+            <td> CNPJ </td>
+            <td> CNPJ da empresa de entrega. </td>
+        </tr>
+        <tr>
+            <td> Endereço </td>
+            <td> Endereço da empresa. </td>
+        </tr>
+        <tr>
+            <td> Telefone </td>
+            <td> Telefone da empresa. </td>
+        </tr>
+    </table>    
+</html>
+
+
+
+
 
 
