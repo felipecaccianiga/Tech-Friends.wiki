@@ -4,3 +4,6 @@
 
 
 ## 📚 Dicionário
+
+### Cliente
+
