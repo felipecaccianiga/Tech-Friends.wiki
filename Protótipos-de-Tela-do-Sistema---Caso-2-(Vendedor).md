@@ -5,3 +5,7 @@
 
 ## Fluxo alternativo 1 - Dados cadastrais inválidos
 
+![alternativo1](https://user-images.githubusercontent.com/56848726/118577162-43f7f880-b760-11eb-9352-7d9aaf01dc5e.jpg)
+
+## Fluxo alternativo 2 - Produto indisponível 
+
