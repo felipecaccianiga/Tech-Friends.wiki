@@ -5,3 +5,5 @@
 
 ## Fluxo alternativo - Destinatário não encontrado
 
+![entregaalt](https://user-images.githubusercontent.com/56848726/118577667-398a2e80-b761-11eb-8a7d-c023e42dd2b9.jpg)
+
