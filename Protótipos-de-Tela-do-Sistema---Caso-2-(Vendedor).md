@@ -9,3 +9,4 @@
 
 ## Fluxo alternativo 2 - Produto indisponível 
 
+![alternativo2](https://user-images.githubusercontent.com/56848726/118577273-7bff3b80-b760-11eb-98ab-c3f0601b7f31.jpg)
