@@ -1,0 +1,4 @@
+## Vendedor envia o produto para a empresa de entrega
+
+![vendedor1](https://user-images.githubusercontent.com/56848726/118577010-04311100-b760-11eb-882b-c5d02b29d37b.jpg)
+![vendedor2](https://user-images.githubusercontent.com/56848726/118577012-04c9a780-b760-11eb-9cd5-4f61c0b28513.jpg)
