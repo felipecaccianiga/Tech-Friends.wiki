@@ -10,3 +10,4 @@
 ***
 
 ## Caso 3
+![caso 3](https://user-images.githubusercontent.com/56848726/120117039-91f9fc80-c161-11eb-8f69-1e5e85e20446.jpg)
