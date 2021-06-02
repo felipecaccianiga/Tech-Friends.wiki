@@ -3,6 +3,7 @@
 **TIA: 41920503**
 
 ![detalhado 1](https://user-images.githubusercontent.com/56848726/120509427-dd4d1e80-c39e-11eb-9ed6-a1c22f09dd09.jpg)
+![caso 1](https://user-images.githubusercontent.com/56848726/120563779-c7ac1900-c3df-11eb-8dd2-8a5e9810d410.jpg)
 
 
 ***
