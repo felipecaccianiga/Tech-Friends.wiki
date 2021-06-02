@@ -16,6 +16,7 @@
 ![detalhado 2](https://user-images.githubusercontent.com/56848726/120509428-de7e4b80-c39e-11eb-982c-c3f7dbc38662.jpg)
 
 
+
 ***
 
 ## Empresa de entrega envia o produto para o cliente
