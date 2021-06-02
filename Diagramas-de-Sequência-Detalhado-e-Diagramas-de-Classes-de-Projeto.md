@@ -3,7 +3,7 @@
 **TIA: 41920503**
 
 ![detalhado 1](https://user-images.githubusercontent.com/56848726/120509427-dd4d1e80-c39e-11eb-9ed6-a1c22f09dd09.jpg)
-
+![diagram de classes de projeto](https://user-images.githubusercontent.com/56848726/120563975-38533580-c3e0-11eb-883e-e3ac829aa31f.jpg)
 
 
 ***
